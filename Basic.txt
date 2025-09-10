@@ -1,0 +1,7 @@
+$ git add test1.txt
+$ git commit
+$ git status
+$ gitk     啟動圖形檢視模式
+$ git commit --amend -m '修改commit節點說明'      [修改作業說明]
+$ exit     離開
+
